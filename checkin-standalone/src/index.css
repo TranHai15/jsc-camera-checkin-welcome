@@ -1,0 +1,25 @@
+body {
+  background: #163962;
+  background: linear-gradient(
+    177deg,
+    rgba(22, 57, 98, 1) 0%,
+    rgba(22, 144, 208, 1) 100%
+  );
+  width: 100%;
+  height: 100%;
+}
+
+.maincontrainer {
+  background-image: url(./assets/2611.jpg);
+  background-size: contain;
+  background-position: center center;
+  background-repeat: no-repeat;
+  height: 100svh;
+  position: relative;
+}
+.maincontrainer > div {
+  position: absolute;
+  bottom: 5%;
+  left: 0;
+  right: 0;
+}
